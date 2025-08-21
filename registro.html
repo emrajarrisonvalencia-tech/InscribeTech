@@ -1,0 +1,316 @@
+TYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ficha de Inscripción - InscribeTech</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requisitos de Inscripción</title>
+    <link rel="stylesheet" href="syles.css"> 
+</head>
+<body>
+    <header>
+        <img src="logo.jpeg" style="float: left;">
+        <h1>Registro</h1>S
+        <nav>
+  <ul>
+    <li><a href="index.html" class="activo">Inicio</a></li>
+    <li><a href="#">Información</a>
+      <ul class="submenu">
+        <li><a href="politicas.html">Políticas de Privacidad</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="faq.html">Preguntas Frecuentes</a></li>
+        <li><a href="calificaciones.html">Calificaciones y Opiniones</a></li>
+        <li><a href="sedes.html">Otras Sedes</a></li>
+        <li><a href="requisitos.html">Requisitos</a></li>
+      </ul>
+    </li>
+    <li><a href="registro.html">Registro</a></li>
+  </ul>
+</nav>
+    </header>
+    <main> 
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      margin: 0;
+      padding: 0;
+      background-color: #f3f3f3;
+    }
+
+    header {
+      background: linear-gradient(to bottom, #000000, #3533cd);
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+
+    header img {
+      float: left;
+      height: 50px;
+      margin-left: 20px;
+    }
+
+    main {
+      padding: 20px;
+      background: white;
+      margin: 20px;
+      border-radius: 10px;
+    }
+    
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+    }
+
+    td, th {
+      border: 1px solid #999;
+      padding: 6px;
+      vertical-align: top;
+    }
+
+    input[type="text"], input[type="email"], input[type="date"], input[type="number"] {
+      width: 100%;
+      border: none;
+      font-size: 12px;
+      background: transparent;
+      outline: none;
+    }
+
+    label {
+      margin-right: 10px;
+    }
+
+    .section {
+      background-color: #ccc;
+      font-weight: bold;
+      padding: 4px;
+      margin: 15px 0 5px;
+    }
+
+    button.btn {
+      display: block;
+      margin: 30px auto;
+      padding: 10px 20px;
+      font-size: 14px;
+      background-color: #3533cd;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button.btn:hover {
+      background-color: #1f1fbf;
+    }
+
+    @media print {
+      button.btn {
+        display: none;
+      }
+
+      body {
+        background-color: white;
+      }
+
+      main {
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>InscribeTech - Ficha de Inscripción</h2>
+  <h3>SGC – Gestión Matrícula | I.E. Monseñor Ramón Arcila</h3>
+</header>
+<main>
+  <p><strong>Fecha:</strong> <input type="date"></p>
+
+  <table>
+    <tr>
+      <td colspan="2">Inscripción para el grado: <input type="number"></td>
+      <td>Año: <input type="number"></td>
+      <td>Sede: <input type="text"></td>
+      <td>Jornada: <input type="text"></td>
+    </tr>
+  </table>
+
+  <div class="section">Datos del Alumno</div>
+  <table>
+    <tr>
+      <td>1er Nombre: <input type="text"></td>
+      <td>2do Nombre: <input type="text"></td>
+      <td>1er Apellido: <input type="text"></td>
+      <td>2do Apellido: <input type="text"></td>
+    </tr>
+    <tr>
+      <td colspan="2">Doc. Identidad: <input type="text"></td>
+      <td colspan="2">
+        Tipo de Doc.:
+        <label><input type="radio" name="nuevo"> c.c</label>
+        <label><input type="radio" name="nuevo"> T.I.</label>
+        <label><input type="radio" name="nuevo"> Reg.C</label>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">Lugar de Nacimiento: <input type="text"></td>
+      <td>Departamento: <input type="text"></td>
+      <td>Fecha de Nacimiento: <input type="date"></td>
+    </tr>
+    <tr>
+      <td>Edad: <input type="number"></td>
+      <td>Tel Fijo: <input type="number"></td>
+      <td>Tel Cel.: <input type="number"></td>
+      <td>Email: <input type="email"></td>
+    </tr>
+    <tr>
+      <td colspan="4">Dirección: <input type="text"></td>
+    </tr>
+    <tr>
+      <td>Barrio: <input type="text"></td>
+      <td>Comuna: <input type="number"></td>
+      <td>Estrato: <input type="number"></td>
+      <td>Sisben: <input type="text"></td>
+    </tr>
+    <tr>
+      <td colspan="2">Acudiente: <input type="text"></td>
+      <td>N° doc: <input type="number"></td>
+      <td>Tel: <input type="number"></td>
+    </tr>
+    <tr>
+      <td colspan="2">Parentesco: <input type="text"></td>
+      <td colspan="2">
+        Carácter:
+        <label><input type="radio" name="nuevo"> Priv.</label>
+        <label><input type="radio" name="nuevo"> Ofic.</label>
+      </td>
+    </tr>
+  </table>
+
+  <div class="section">Documentos que debe traer</div>
+  <table>
+    <tr>
+      <td><label><input type="checkbox"> Copia Doc</label></td>
+      <td><label><input type="checkbox"> Copia último boletín</label></td>
+      <td><label><input type="checkbox"> Cert. Grado Anterior</label></td>
+      <td><label><input type="checkbox"> Copia recibo serv. públicos</label></td>
+    </tr>
+  </table>
+
+  <div class="section">Información Académica</div>
+<table>
+  <tr>
+    <td colspan="2">
+      ¿Es nuevo en la institución?<br>
+      <label><input type="radio" name="nuevo_en_institucion" value="si"> Sí</label>
+      <label><input type="radio" name="nuevo_en_institucion" value="no"> No</label>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4">
+      Condición al terminar el grado anterior:<br>
+      <label><input type="radio" name="condicion_grado" value="aprobo"> Aprobó</label>
+      <label><input type="radio" name="condicion_grado" value="reprobo"> Reprobó</label>
+      <label><input type="radio" name="condicion_grado" value="no_estudio"> No estudió</label>
+      <label><input type="radio" name="condicion_grado" value="deserto"> Desertó</label>
+      <label><input type="radio" name="condicion_grado" value="promovido"> Promovido</label>
+      <label><input type="radio" name="condicion_grado" value="expulsado"> Expulsado</label>
+    </td>
+  </tr>
+</table>
+  <div class="section">Información Especial</div>
+  <table>
+    <tr>
+      <td>¿Tiene discapacidad?
+        <label><input type="radio" name="discapacidad"> Sí</label>
+        <label><input type="radio" name="discapacidad"> No</label>
+      </td>
+      <td>Sordera Profunda <input type="checkbox"></td>
+      <td>Baja Audición <input type="checkbox"></td>
+      <td>Baja Visión <input type="checkbox"></td>
+      <td>Ceguera <input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td>Parálisis Cerebral <input type="checkbox"></td>
+      <td>Les. Neuro Muscular <input type="checkbox"></td>
+      <td>Autismo <input type="checkbox"></td>
+      <td>Def. Cognitiva <input type="checkbox"></td>
+      <td>S. de Down <input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td>Múltiple <input type="checkbox"></td>
+      <td>Otros <input type="text"></td>
+      <td colspan="3">
+        Capacidades Excepcionales:
+        <label><input type="radio" name="excepcional"> Sí</label>
+        <label><input type="radio" name="excepcional"> No</label><br>
+        <label><input type="checkbox"> Superdotado</label>
+        <label><input type="checkbox"> Talento Científico</label>
+        <label><input type="checkbox"> Talento Técnico</label>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">¿Pertenece a resguardo indígena?
+        <label><input type="radio" name="resguardo"> Sí</label>
+        <label><input type="radio" name="resguardo"> No</label>
+      </td>
+      <td colspan="2">¿Población víctima del conflicto?
+        <label><input type="radio" name="victima"> Sí</label>
+        <label><input type="radio" name="victima"> No</label>
+      </td>
+      <td>
+        <label><input type="checkbox"> Desplazado</label>
+        <label><input type="checkbox"> Hijo de Desmovilizado</label>
+     </td>
+    </tr>
+    <tr>
+      <td>Desplazado <input type="checkbox"></td>
+      <td>Desvinculado G. Armados <input type="checkbox"></td>
+      <td>Hijo de Desmovilizado <input type="checkbox"></td>
+      <td>Mun. Expulsor: <input type="text"></td>
+      <td>Dep. Expulsor: <input type="text"></td>
+    </tr>
+    <tr>
+      <td colspan="2">Fecha de Expulsión: <input type="date"></td>
+    </tr>
+  </table>
+
+  <div class="section">Fuente de Recursos</div>
+  <table>
+    <tr>
+      <td><input type="checkbox"> Propios</td>
+      <td><input type="checkbox"> SGP</td>
+      <td><input type="checkbox"> FNR</td>
+      <td><input type="checkbox"> Otros de la Nac.</td>
+    </tr>
+    <tr>
+      <td>Madre Cabeza de Familia
+        <label><input type="radio" name="madre"> Sí</label>
+        <label><input type="radio" name="madre"> No</label>
+      </td>
+      <td>Beneficiario Hijo de Madre cabeza de Familia
+        <label><input type="radio" name="benef_hijo"> Sí</label>
+        <label><input type="radio" name="benef_hijo"> No</label>
+      </td>
+      <td>Beneficiario de la Fuerza Pública
+        <label><input type="radio" name="fuerza_pub"> Sí</label>
+        <label><input type="radio" name="fuerza_pub"> No</label>
+      </td>
+      <td>Beneficiario héroes de la Nación
+        <label><input type="radio" name="heroes"> Sí</label>
+        <label><input type="radio" name="heroes"> No</label>
+      </td>
+    </tr>
+  </table>
+
+  <button class="btn" onclick="window.print()">Imprimir o Guardar como PDF</button>
+</main>
+
+</body>
+</html>

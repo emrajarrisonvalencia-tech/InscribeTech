@@ -1,0 +1,89 @@
+InscribeTech
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="syles.css">
+    <title>Calificaciones y Opiniones - InscribeTech</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-titulo">
+            <img src="logo.jpeg" alt="Logo InscribeTech" class="logo">
+            <h1>Calificaciones y Opiniones</h1>
+        </div>
+        <nav>
+  <ul>
+    <li><a href="index.html" class="activo">Inicio</a></li>
+    <li><a href="#">Información</a>
+      <ul class="submenu">
+        <li><a href="politicas.html">Políticas de Privacidad</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="faq.html">Preguntas Frecuentes</a></li>
+        <li><a href="calificaciones.html">Calificaciones y Opiniones</a></li>
+        <li><a href="sedes.html">Otras Sedes</a></li>
+        <li><a href="requisitos.html">Requisitos</a></li>
+      </ul>
+    </li>
+    <li><a href="registro.html">Registro</a></li>
+  </ul>
+</nav>
+    </header>
+
+    <main>
+        <section class="resumen-calificaciones">
+            <h2>Promedio General</h2>
+            <p class="estrellas">
+                ⭐⭐⭐⭐☆ (4.2 de 5)
+            </p>
+        </section>
+
+        <section class="opiniones">
+            <h2>Lo que dicen los usuarios</h2>
+            <div class="opinion">
+                <h3><i class="fas fa-user-circle"></i> Ana Rodríguez</h3>
+                <p class="estrellas">⭐⭐⭐⭐⭐</p>
+                <p>Excelente plataforma, facilita mucho el proceso de inscripción y ahorra tiempo.</p>
+            </div>
+            <div class="opinion">
+                <h3><i class="fas fa-user-circle"></i> Carlos Pérez</h3>
+                <p class="estrellas">⭐⭐⭐⭐</p>
+                <p>Muy buena idea, aunque podría ser más rápida la validación de datos.</p>
+            </div>
+            <div class="opinion">
+                <h3><i class="fas fa-user-circle"></i> Laura Gómez</h3>
+                <p class="estrellas">⭐⭐⭐⭐⭐</p>
+                <p>Me encanta, todo está claro y bien organizado.</p>
+            </div>
+        </section>
+
+        <section class="dejar-opinion">
+            <h2>Deja tu Opinión</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="comentario">Comentario:</label>
+                <textarea id="comentario" name="comentario" rows="4" required></textarea>
+
+                <label for="calificacion">Calificación:</label>
+                <select id="calificacion" name="calificacion" required>
+                    <option value="5">⭐⭐⭐⭐⭐ Excelente</option>
+                    <option value="4">⭐⭐⭐⭐ Muy buena</option>
+                    <option value="3">⭐⭐⭐ Buena</option>
+                    <option value="2">⭐⭐ Regular</option>
+                    <option value="1">⭐ Mala</option>
+                </select>
+
+                <button type="submit">Enviar Opinión</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 InscribeTech - Gestión Administrativa</p>
+    </footer>
+</body>
+</html>

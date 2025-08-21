@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sedes - I.E. Monseñor Ramón Arcila</title>
+  <link rel="stylesheet" href="syles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      background-color: #002244;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav ul li a {
+      color: white;
+      padding: 10px 15px;
+      display: block;
+      text-decoration: none;
+    }
+
+    nav ul li:hover > a {
+      background-color: #004488;
+    }
+
+    nav ul li ul.submenu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #002244;
+      min-width: 200px;
+      z-index: 1000;
+    }
+
+    nav ul li:hover ul.submenu {
+      display: block;
+    }
+
+    nav ul li ul.submenu li a {
+      padding: 10px;
+    }
+
+    .contenedor-sedes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .tarjeta-sede {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 300px;
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+
+    .tarjeta-sede:hover {
+      transform: translateY(-5px);
+    }
+
+    .tarjeta-sede h2 {
+      color: #003366;
+    }
+
+    .tarjeta-sede p {
+      margin: 5px 0;
+    }
+
+    .info-extra {
+      display: none;
+      margin-top: 10px;
+    }
+
+    .info-extra iframe {
+      width: 100%;
+      height: 200px;
+      border: 0;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #003366;
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sedes de la I.E. Monseñor Ramón Arcila</h1>
+    <p>Conoce cada una de nuestras ubicaciones educativas</p>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#" class="activo">Información</a>
+          <ul class="submenu">
+            <li><a href="politicas.html">Políticas de Privacidad</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="faq.html">Preguntas Frecuentes</a></li>
+            <li><a href="calificaciones.html">Calificaciones y Opiniones</a></li>
+            <li><a href="sedes.html">Otras Sedes</a></li>
+            <li><a href="requisitos.html">Requisitos</a></li>
+          </ul>
+        </li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contenedor-sedes">
+
+    <div class="tarjeta-sede">
+      <h2>Sede Raúl Silva Holguín</h2>
+      <p><strong>Dirección:</strong> Diagonal 26 K No. 83-24</p>
+      <p><strong>Teléfono:</strong> 310 292 5879</p>
+      <div class="info-extra">
+        <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2sco!4v1755027149806!5m2!1ses-419!2sco!6m8!1m7!1s5ONI7NuKE2d6khXD4Fze9w!2m2!1d3.427432074400438!2d-76.48097993517251!3f14.849711!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <div class="tarjeta-sede">
+      <h2>Sede Alfonso Reyes Echandía</h2>
+      <p><strong>Dirección:</strong> Diagonal 26 P16 No. 105-04</p>
+      <p><strong>Teléfono:</strong> 310 292 1824</p>
+      <div class="info-extra">
+        <!-- Aquí pegas el código del mapa de Google Maps -->
+        <iframe src="AQUI_TU_MAPA"></iframe>
+      </div>
+    </div>
+
+    <div class="tarjeta-sede">
+      <h2>Escuela Puertas del Sol IV y V</h2>
+      <p><strong>Dirección:</strong> Calle 84 No. 26 C - 04</p>
+      <p><strong>Teléfono:</strong> 310 291 6884</p>
+      <div class="info-extra">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.6892863807207!2d-76.47686911114502!3d3.425635100000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e30a76bd09e8907%3A0x3384addbd30ddc10!2smonse%C3%B1or%20Ramon%20Arcila%20los%20mangos!5e0!3m2!1ses-419!2sco!4v1755029113605!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    &copy; 2025 I.E. Monseñor Ramón Arcila | InscribeTech
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tarjeta-sede').forEach(tarjeta => {
+      tarjeta.addEventListener('click', () => {
+        const infoExtra = tarjeta.querySelector('.info-extra');
+        infoExtra.style.display = infoExtra.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>

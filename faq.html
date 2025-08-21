@@ -1,0 +1,162 @@
+InscribeTech
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas Frecuentes - InscribeTech</title>
+    <link rel="stylesheet" href="syles.css">
+    <style>
+        /* ===== PREGUNTAS FRECUENTES (ACORDEÓN) ===== */
+        .acordeon {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #f1f1f1;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+
+        .pregunta {
+            width: 100%;
+            background: #3533cd;
+            color: #fff;
+            border: none;
+            outline: none;
+            text-align: left;
+            padding: 15px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .pregunta:hover {
+            background: #1d1abf;
+        }
+
+        .icono {
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .respuesta {
+            background: #ffffff;
+            overflow: hidden;
+            max-height: 0;
+            transition: max-height 0.4s ease;
+            border-radius: 0 0 5px 5px;
+            padding: 0 15px;
+        }
+
+        .respuesta p {
+            margin: 10px 0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+ <header>
+        <div class="logo-titulo">
+            <img src="logo.jpeg" alt="Logo InscribeTech" class="logo">
+            <h1>Preguntas Frecuentes</h1>
+        </div>
+       <nav>
+  <ul>
+    <li><a href="index.html" class="activo">Inicio</a></li>
+    <li><a href="#">Información</a>
+      <ul class="submenu">
+        <li><a href="politicas.html">Políticas de Privacidad</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="faq.html">Preguntas Frecuentes</a></li>
+        <li><a href="calificaciones.html">Calificaciones y Opiniones</a></li>
+        <li><a href="sedes.html">Otras Sedes</a></li>
+        <li><a href="requisitos.html">Requisitos</a></li>
+      </ul>
+    </li>
+    <li><a href="registro.html">Registro</a></li>
+  </ul>
+</nav>
+    </header>
+
+
+    <main>
+        <section class="faq">
+            <div class="acordeon">
+                <div class="item">
+                    <button class="pregunta">
+                        ¿Cómo puedo inscribirme? <span class="icono">+</span>
+                    </button>
+                    <div class="respuesta">
+                        <p>Debes acercarte presencialmente a la institución con los requisitos solicitados.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <button class="pregunta">
+                        ¿Cómo funciona la página? <span class="icono">+</span>
+                    </button>
+                    <div class="respuesta">
+                        <p>La página permite diligenciar formularios en línea para evitar errores y ahorrar tiempo.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <button class="pregunta">
+                        ¿Incluye asistencia en línea? <span class="icono">+</span>
+                    </button>
+                    <div class="respuesta">
+                        <p>Sí, incluye un chatbot que resuelve dudas sobre trámites administrativos.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <button class="pregunta">
+                        ¿Qué pasa si cometo un error en el formulario? <span class="icono">+</span>
+                    </button>
+                    <div class="respuesta">
+                        <p>Podrás corregirlo antes de imprimir el formulario validado.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <button class="pregunta">
+                        ¿El sistema reduce el uso de papel? <span class="icono">+</span>
+                    </button>
+                    <div class="respuesta">
+                        <p>Sí, solo imprime los formularios cuando son validados correctamente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 InscribeTech - Gestión Administrativa</p>
+    </footer>
+
+    <script>
+        const preguntas = document.querySelectorAll('.pregunta');
+
+        preguntas.forEach(pregunta => {
+            pregunta.addEventListener('click', () => {
+                pregunta.classList.toggle('active');
+                const respuesta = pregunta.nextElementSibling;
+
+                if (respuesta.style.maxHeight) {
+                    respuesta.style.maxHeight = null;
+                } else {
+                    respuesta.style.maxHeight = respuesta.scrollHeight + "px";
+                }
+
+                const icono = pregunta.querySelector('.icono');
+                icono.textContent = icono.textContent === '+' ? '−' : '+';
+            });
+        });
+    </script>
+</body>
+</html>
